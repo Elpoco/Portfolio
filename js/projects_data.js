@@ -14,7 +14,7 @@ const portfolioData = {
     portfolioUrl: "https://elpoco.github.io/Portfolio/print.html",
     address: "서울 성동구 성수동",
     birth: "1996.11.25",
-    summary: "모바일 게임 및 Steam 인디 게임을 정식 런칭한 4년 차 Unity 클라이언트 프로그래머입니다."
+    summary: "Android·iOS 앱과 웹 백엔드를 거쳐 Unity 게임 클라이언트까지, 다양한 플랫폼에서 서비스를 출시해 온 7년 차 개발자입니다. 최근에는 Steam 게임 2종을 직접 출시하고 운영하고 있습니다."
 
     //다양한 프로젝트를 경험하며 실무 역량과 문제 해결 능력을 쌓아온 게임 개발자입니다.
 
@@ -27,7 +27,7 @@ const portfolioData = {
     { name: "C#", category: "Game" },
     { name: "C/C++", category: "Game" },
 
-    { name: "Photon", category: "Networking" },
+    { name: "Photon PUN2", category: "Networking" },
     { name: "Unity Netcode", category: "Networking" },
     { name: "Steamworks", category: "Networking" },
 
@@ -47,8 +47,8 @@ const portfolioData = {
       id: "exp_indie",
       company: "개인 프로젝트",
       period: "2026.02 ~ ",
-      role: "Unity 클라이언트 개발",
-      description: "스팀 게임 출시를 목표로 개인 프로젝트를 진행 중입니다.",
+      role: "Unity 게임 개발 · Steam 출시 및 운영",
+      description: "Steam 게임 2종(Rope Up!, Tiny Village)을 출시했습니다.\n기획부터 개발, 스토어 페이지 운영, 출시 후 업데이트까지 직접 진행하고 있습니다.",
       type: "company"
     },
     {
@@ -59,20 +59,20 @@ const portfolioData = {
       description: "모바일 3D 방치형 게임과 하이퍼 캐주얼 게임을 개발했습니다.\n콘텐츠 단위로 클라이언트와 백엔드를 함께 개발했으며, 아트팀과 협업하여 이펙트, 애니메이션 연출을 게임에 적용했습니다.",
       type: "company"
     },
-    {
-      id: "exp_kyungil",
-      company: "경일 게임 아카데미",
-      period: "2021.11 ~ 2022.06",
-      role: "C++ / Unity 프로그래밍 교육 수료",
-      description: "C++ WinAPI, Unity 기반 클라이언트 프로그래밍 과정 수료했습니다.",
-      type: "education"
-    },
+    // {
+    //   id: "exp_kyungil",
+    //   company: "경일 게임 아카데미",
+    //   period: "2021.12 ~ 2022.05",
+    //   role: "C++ / Unity 프로그래밍 교육 수료",
+    //   description: "C++ WinAPI, Unity 기반 클라이언트 프로그래밍 과정을 수료했습니다.",
+    //   type: "education"
+    // },
     {
       id: "exp_banco",
-      company: "뱅코",
+      company: "뱅코 (현 보라비트)",
       period: "2021.06 ~ 2021.10",
       role: "백엔드 개발",
-      description: "가상화폐 거래소 관련 웹 백엔드 유지보수 및 기능 개발을 했습니다.",
+      description: "가상화폐 거래소 관련 웹 백엔드 유지보수 및 기능 개발을 담당했습니다.",
       type: "company"
     },
     {
@@ -80,7 +80,7 @@ const portfolioData = {
       company: "톡솔루션",
       period: "2019.08 ~ 2021.05",
       role: "앱 / 웹, 백엔드 개발",
-      description: "Java 안드로이드 앱 개발을 시작으로 Swift를 사용해 iOS 앱 개발 후 웹과 백엔드 개발, 하이브리드 앱까지 개발을 했습니다.",
+      description: "Java 안드로이드 앱 개발을 시작으로 Swift를 사용해 iOS 앱 개발 후 웹과 백엔드 개발, 하이브리드 앱까지 개발했습니다.",
       type: "company"
     },
     {
@@ -88,47 +88,60 @@ const portfolioData = {
       company: "위고 컴퍼니",
       period: "2019.05 ~ 2019.08",
       role: "안드로이드 앱 개발",
-      description: "가상화폐의 주변 기기 관련 앱 개발을 했습니다.",
+      description: "가상화폐의 주변 기기 관련 앱을 개발했습니다.",
       type: "company"
     },
-    {
-      id: "exp_mirae",
-      company: "미래능력 개발 교육원",
-      period: "2018.09 ~ 2019.05",
-      role: "안드로이드 앱 프로그래밍 교육 수료",
-      description: "자바, 안드로이드 SDK, 모바일 앱 개발 과정 수료 했습니다.",
-      type: "education"
-    }
+    // {
+    //   id: "exp_mirae",
+    //   company: "미래능력 개발 교육원",
+    //   period: "2018.09 ~ 2019.05",
+    //   role: "안드로이드 앱 프로그래밍 교육 수료",
+    //   description: "자바, 안드로이드 SDK, 모바일 앱 개발 과정을 수료했습니다.",
+    //   type: "education"
+    // }
   ],
   projects: [
     {
       id: "proj_tinyvillage",
       companyId: "exp_indie",
       name: "Tiny Village",
-      period: "2026.06 ~ 2026.09",
-      type: "Idle Simulation Game",
+      period: "2026.06 ~ 2026.11",
+      type: "Incremental Village Builder",
       role: "1인 개발",
-      tech: ["Unity", "C#"],
+      tech: ["Unity", "C#", "Job System", "Burst", "DOTween"],
       cardBanner: "assets/images/tinyvillage/banner.png",
       banner: "assets/images/tinyvillage/library.png",
       hero: "assets/images/tinyvillage/hero.png",
       playLink: "https://store.steampowered.com/app/4743040/Tiny_Village/",
       youtubeUrl: "https://www.youtube.com/embed/zJQGXy6nouo?si=C1mJawCNNr6aGFmd",
       platforms: ["Steam"],
-      description: "로그라이크 요소와 유행하고있는 인크리멘탈을 결합한 게임.",
+      description: "마우스로 자원을 모으고 건물을 해금해 작은 마을을 키워 나가는 픽셀 아트 인크리멘탈 게임. 기획부터 개발, Steam 출시, 라이브 업데이트까지 1인으로 진행.",
       details: [
-        "Tilemap 컴포넌트 기반 그리드 좌표계 변환 및 건물 배치 유효성 검사 로직 구현",
-        "인게임 시간 축(낮/밤, 4계절) 계절별 맵 타일/환경 전환 연동",
-        "주민 일과 루틴 구현",
+        "마우스 클릭 채집 → 건물 해금 → 마을 확장으로 이어지는 인크리멘탈 코어 루프 구현",
+        "마을 업그레이드 진행도에 따라 채집량과 속도가 성장하는 주민 자동 채집 시스템 구현",
+        "스킬트리형 업그레이드 노드 및 노드 연결선 UI 구현",
+        "랜덤 버프 및 채집 도구 상점 시스템 구현",
+        "인게임 시간 축(낮/밤, 4계절)에 따른 맵 타일 및 환경 전환 연동",
+        "출시 후 유저 리뷰 기반 밸런스 조정 및 편의 기능 업데이트 운영"
       ],
       technical: [
         {
           title: "타일 그리드 좌표 연산",
           desc: "월드 좌표와 셀 좌표 간 상호 변환 및 다중 타일 점유(Multi-tile Occupancy) 건물 설치 시 충돌 영역 검사 로직 구현"
+        },
+        {
+          title: "Job System · Burst 최적화",
+          desc: "채집 시 대량으로 발생하는 자원 드랍 처리 연산을 Job System과 Burst Compiler로 병렬 처리하여 메인 스레드 부하 감소"
+        },
+        {
+          title: "오브젝트 풀링 및 트윈 수명 관리",
+          desc: "빈번하게 생성되는 자원 및 팝업 오브젝트에 풀링을 적용하고, DOTween 트윈 수명을 관리하여 파괴된 Transform 참조 오류와 트윈 용량 경고 해결"
         }
       ],
       achievements: [
-        { title: "Steam Demo Release", desc: "스팀 데모 출시 및 피드백 수렴" }
+        { title: "Steam Release", desc: "Steam 정식 출시 및 라이브 업데이트 운영" },
+        { title: "Sales & Reviews", desc: "누적 판매 640+ · 유저 평가 긍정 85%" },
+        { title: "Wishlist & Demo", desc: "누적 위시리스트 1,900+ · 데모 플레이어 1,800+" }
       ],
       screenshots: [
         "assets/images/tinyvillage/screenshot_01.png",
@@ -143,7 +156,7 @@ const portfolioData = {
       companyId: "exp_indie",
       name: "Rope Up!",
       period: "2026.03 ~ 2026.05",
-      type: "Commercial Game",
+      type: "Multiplayer Climbing Game",
       role: "클라이언트 개발",
       tech: ["Unity", "C#", "Unity Netcode", "Steamworks"],
       cardBanner: "assets/images/ropeup/banner.png",
@@ -152,13 +165,11 @@ const portfolioData = {
       playLink: "https://store.steampowered.com/app/4595740/Rope_Up/",
       youtubeUrl: "https://www.youtube.com/embed/O7HDu78Jo4k",
       platforms: ["Steam"],
-      description: "Steam 정식 출시한 물리 기반 실시간 멀티플레이 클라이밍 게임. SpringJoint와 Rigidbody를 활용한 로프 스윙 물리 및 NGO 기반 네트워크 동기화 개발.",
+      description: "로프 스윙으로 지형을 오르는 물리 기반 실시간 멀티플레이 클라이밍 게임 (Steam 정식 출시). SpringJoint 로프 물리와 NGO 기반 네트워크 동기화 개발.",
       details: [
         "SpringJoint와 Rigidbody 기반 로프 스윙 및 반동 물리 이동 시스템 구현",
-        "Unity Netcode for GameObjects(NGO) 기반 실시간 플레이어 위치 및 로프 상태 동기화",
+        "NGO 기반 실시간 플레이어 위치 및 로프 상태 동기화",
         "호스트-클라이언트 간 게임 룸 설정(최대 인원, 난이도, 체크포인트 공유) 동기화",
-        "플레이어 캐릭터 표정 파츠 교체 시스템 구현",
-        "마우스 감도 조절 및 키 매핑 설정 기능 구현",
         "Steamworks API 연동 - 오버레이 친구 초대 구현 및 스팀 업적 연동",
         "Steam Cloud Save를 활용한 게임 세이브 데이터 동기화",
       ],
@@ -205,17 +216,17 @@ const portfolioData = {
       companyId: "exp_indie",
       name: "Mushroom Jump Tycoon",
       period: "2026.01",
-      type: "Roblox Game",
-      role: "1인 개발",
+      type: "Roblox Tycoon Game",
+      role: "1인 개발 (사이드 프로젝트)",
       tech: ["Roblox", "Luau"],
       cardBanner: "assets/images/mushroom/banner.png",
       banner: "assets/images/mushroom/library.png",
       hero: "assets/images/mushroom/hero.png",
       playLink: "",
-      platforms: ["PC"],
+      platforms: ["Roblox"],
       description: "Roblox 플랫폼 기반 3D 인크리멘탈 타이쿤 게임. 버섯 발판 인터랙션을 통한 재화 파밍 및 업그레이드 루프 개발.",
       details: [
-        "버섯 발판 충돌(Touched) 이벤트 기반 점프 인터랙션 및 재화 획득 로직 구현",
+        "버섯 발판 충돌 이벤트 기반 점프 인터랙션 및 재화 획득 로직 구현",
         "재화 소비를 통한 버섯 티어 해금, 스폰 주기 및 획득 배율 업그레이드 시스템 구현",
         "RemoteEvent를 활용한 클라이언트 UI 상호작용 및 서버 재화/데이터 검증 처리",
         "DataStoreService를 활용한 플레이어 재화 및 업그레이드 단계 영구 저장"
@@ -232,8 +243,8 @@ const portfolioData = {
       ],
       achievements: [
         {
-          title: "Roblox R&D",
-          desc: "Roblox Studio 및 Luau 언어 스택 연구 개발"
+          title: "New Platform",
+          desc: "Roblox Studio · Luau 스택을 새로 익혀 1인 개발로 완성"
         },
       ],
       screenshots: [
@@ -247,19 +258,19 @@ const portfolioData = {
       companyId: "exp_fireshrike",
       name: "FANTASY x HUNTERS",
       period: "2025.07 ~ 2026.01",
-      type: "Commercial Game",
+      type: "Hyper-casual Action RPG",
       role: "클라이언트 개발",
       tech: ["Unity", "C#"],
       cardBanner: "assets/images/fantasyhunter/banner.png",
       banner: "assets/images/fantasyhunter/library.png",
       hero: "assets/images/fantasyhunter/hero.png",
-      playLink: "https://play.google.com/store/search?q=fantasy+hunters&c=apps&hl=ko",
-      platforms: ["Android"],
+      playLink: "https://play.google.com/store/apps/details?id=com.fireshrike.rpg&hl=ko",
+      appleLink: "https://apps.apple.com/kr/app/fantasy-x-hunters/id6760637297",
+      platforms: ["Android", "iOS"],
       description: "모바일 하이퍼 캐주얼 액션 RPG. 다수의 무기별 고유 공격 메커니즘 및 몬스터 전투/스킬 시스템 개발.",
       details: [
-        "추상 클래스(BaseAttack) 기반 무기/스킬 공통 기능 캡슐화 및 신규 스킬 확장 구조 설계",
+        "추상 클래스 기반 무기/스킬 공통 기능 캡슐화 및 신규 스킬 확장 구조 설계",
         "몬스터 FSM 기반 타겟 추적, 공격 사거리 체크 및 패턴 실행 로직 구현",
-        "공격 판정 및 피격 시 카메라 셰이크, 넉백 연출 구현",
         "오브젝트 풀링 패턴 적용으로 투사체 및 피격 파티클 이펙트 재사용 구조 구축",
         "보스 처치 시 트로피 연출 시퀀스 구현"
       ],
@@ -271,8 +282,8 @@ const portfolioData = {
       ],
       achievements: [
         {
-          title: "Google Play Launch",
-          desc: "구글 플레이 스토어 출시"
+          title: "Global App Store",
+          desc: "AOS/iOS 마켓 런칭 및 서비스"
         },
       ],
       screenshots: [
@@ -289,8 +300,8 @@ const portfolioData = {
       companyId: "exp_fireshrike",
       name: "카페 라이프: 레스토랑 게임 (Cafe Life)",
       period: "2024.12 ~ 2025.06",
-      type: "Commercial Game",
-      role: "클라이언트 메인 개발",
+      type: "Restaurant Tycoon Game",
+      role: "클라이언트 1인 개발",
       tech: ["Unity", "C#"],
       cardBanner: "assets/images/cafelife/banner.png",
       banner: "assets/images/cafelife/library.png",
@@ -299,12 +310,12 @@ const portfolioData = {
       appleLink: "https://apps.apple.com/us/app/%EC%B9%B4%ED%8E%98-%EB%9D%BC%EC%9D%B4%ED%94%84-%EC%B9%B4%ED%8E%98-%EB%A7%88%EB%8B%88%EC%95%84-cafe-life/id6747019708?l=ko",
       youtubeUrl: "https://www.youtube.com/embed/0BbcYxbbi_o?si=QT3qbCkg-nSXxcBI",
       platforms: ["Android", "iOS"],
-      description: "레스토랑 운영 모바일 하이퍼 캐주얼 타이쿤 게임 (글로벌 AOS/iOS 런칭). 손님 주문-서빙-정산 루프 및 Task 기반 NPC AI 시스템 개발.",
+      description: "레스토랑 운영 모바일 하이퍼 캐주얼 타이쿤 게임 (글로벌 AOS/iOS 런칭). 클라이언트 전체를 1인으로 개발했으며, 손님 주문-서빙-정산 루프와 Task 기반 NPC 행동 시스템을 구축.",
       details: [
         "조리, 판매, 매장 확장으로 이어지는 코어 게임플레이 루프 구현",
-        "대기열(Queue) 기반 손님 입장, 카운터 주문, 테이블 배정 및 퇴장 라이프사이클 구현",
+        "손님 입장, 카운터 주문, 테이블 배정 및 퇴장 라이프사이클 구현",
         "직원 역할군(조리, 서빙, 청소)별 우선순위 기반 Task 분배 및 작업 시퀀스 처리 로직 구현",
-        "NavMeshAgent를 활용한 매장 내 경로 탐색",
+        "NavMeshAgent 기반 직원·손님 NPC의 매장 내 경로 탐색 및 목적지 이동 처리",
         "업그레이드 스탯 연동",
         "출석 보상 및 랜덤 이벤트 시스템 구현"
       ],
@@ -314,7 +325,7 @@ const portfolioData = {
           desc: "복합 작업(냉장고 재료 픽업 -> 조리대 이동 -> 조리 대기 -> 서빙대 이동)을 단계별 상태 노드로 쪼개어 실패나 취소 시 안정적으로 이전 상태로 롤백 가능한 시퀀스 구조 구축"
         },
         {
-          title: "역할군 기반 직원 AI",
+          title: "역할군 기반 직원 행동 로직",
           desc: "각 직원이 보유한 역량과 역할(요리사, 서버, 청소부)에 맞춰 작업 대기열에서 적합한 Task를 우선 인출하여 처리하도록 설계"
         },
         {
@@ -341,8 +352,8 @@ const portfolioData = {
       companyId: "exp_fireshrike",
       name: "My Food Street",
       period: "2024.07 ~ 2024.11",
-      type: "Commercial Game",
-      role: "클라이언트 메인 개발",
+      type: "Food Court Tycoon Game",
+      role: "클라이언트 1인 개발",
       tech: ["Unity", "C#"],
       cardBanner: "assets/images/myfoodstreet/banner.png",
       banner: "assets/images/myfoodstreet/library.png",
@@ -351,13 +362,13 @@ const portfolioData = {
       playLink: "https://play.google.com/store/apps/details?id=com.fireshrike.h1&hl=ko",
       appleLink: "https://apps.apple.com/us/app/my-food-street/id6736931912?l=ko",
       platforms: ["Android", "iOS"],
-      description: "푸드코트 운영 모바일 하이퍼 캐주얼 타이쿤 게임 (글로벌 AOS/iOS 런칭). 식재료 수집, 요리 제작, 판매 및 매장 확장 코어 루프 개발.",
+      description: "푸드코트 운영 모바일 하이퍼 캐주얼 타이쿤 게임 (글로벌 AOS/iOS 런칭). 아트 2인과 협업하며 클라이언트 전체를 1인으로 개발했으며, 식재료 수집부터 요리 제작, 판매, 매장 확장으로 이어지는 코어 루프를 구축.",
       details: [
         "식재료 수집부터 조리, 판매, 매장 확장으로 이어지는 코어 게임플레이 루프 구현",
-        "직원 및 손님 상태 머신(FSM) 및 동선 탐색 로직 구현",
+        "직원 및 손님 상태 머신 및 동선 탐색 로직 구현",
         "플레이어 스탯 및 코스튬 스킨 교체 시스템 구현",
         "매장 시설물 해금 및 구역 확장 구현",
-        "출석 보상 구현",
+        "일일 출석 보상 시스템 구현",
         "장비 뽑기, 합성 및 장착 스탯 연동 시스템 구현"
       ],
       technical: [
@@ -387,23 +398,22 @@ const portfolioData = {
       companyId: "exp_fireshrike",
       name: "나노스페이스",
       period: "2023.09 ~ 2024.04",
-      type: "Commercial Game",
+      type: "Idle Action RPG",
       role: "클라이언트 & 백엔드 개발",
-      tech: ["Unity", "C#", "PlayFab", "Azure Functions", "Photon PUN2"],
+      tech: ["Unity", "C#", "Photon PUN2", "PlayFab", "Azure Functions", "TypeScript", "MySQL"],
       cardBanner: "assets/images/nanospace/banner.png",
       banner: "assets/images/nanospace/library.png",
       hero: "assets/images/nanospace/hero.png",
       youtubeUrl: "https://www.youtube.com/embed/ZWSOQbO8h9Q?si=hWSv0j7JXxLb3TN8",
       playLink: "--https://play.google.com/store/apps/details?id=com.galileo.r3&hl=ko",
-      appleLink: "--https://apps.apple.com/kr/app/%EB%B3%84%EB%B9%9B%EA%B8%B0%EC%82%AC-%ED%82%A4%EC%9A%B0%EA%B8%B0/id1661086445",
+      appleLink: "",
       platforms: ["Android", "iOS"],
       description: "모바일 3D 방치형 액션 RPG. 실시간 레이드 콘텐츠 클라이언트 구현 및 백엔드 서버 기능 연동.",
       details: [
         "Photon PUN2 기반 실시간 협동 보스 레이드 동기화 (방 생성, 플레이어 동기화, 보스 패턴 공유)",
-        "무기 스왑에 따른 스킬 셋 실시간 변경 및 전투 메커니즘 구현",
+        "무기 스왑에 따른 스킬 셋 실시간 변경 및 캐릭터 스킬·전투 메커니즘 구현",
         "Unity Timeline을 활용한 보스 패턴 및 컷씬 연출 시스템 구축",
-        "TypeScript 기반 Azure Functions 및 PlayFab 연동: 던전 보상 검증 및 지급 API 개발",
-        "캐릭터 스킬 구현"
+        "TypeScript 기반 Azure Functions 및 PlayFab 연동: 던전 보상 검증 및 지급 API 개발"
       ],
       technical: [
         {
@@ -437,9 +447,9 @@ const portfolioData = {
       companyId: "exp_fireshrike",
       name: "별빛기사 키우기",
       period: "2022.06 ~ 2023.08",
-      type: "Commercial Game",
+      type: "Idle Action RPG",
       role: "클라이언트 & 백엔드 개발",
-      tech: ["Unity", "C#"],
+      tech: ["Unity", "C#", "PlayFab", "Azure Functions", "TypeScript", "MySQL"],
       cardBanner: "assets/images/stellarknight/banner.png",
       banner: "assets/images/stellarknight/library.png",
       hero: "assets/images/stellarknight/hero.png",
@@ -449,9 +459,9 @@ const portfolioData = {
       platforms: ["Android", "iOS"],
       description: "모바일 3D 방치형 액션 RPG. 스테이지/던전 전투 로직 및 콘텐츠 클라이언트/백엔드 기능 개발.",
       details: [
-        "재화 던전(골드, 강화석, 보석)별 고유 클리어 조건 및 제한시간 타이머 로직 구현",
-        "보스 패턴(범위 공격, 돌진 기믹) AI 구현",
-        "캐릭터 스킬 구현"
+        "보스 패턴(범위 공격, 돌진 기믹) 로직 구현",
+        "캐릭터 스킬 발동 연출 및 데미지 판정 구현",
+        "TypeScript 기반 Azure Functions 및 PlayFab 연동: 던전 클리어 보상 검증·지급 API 개발"
       ],
       technical: [
         {
@@ -485,10 +495,10 @@ const portfolioData = {
     },
     {
       id: "proj_dungreed",
-      companyId: "exp_kyungil",
+      companyId: "",
       name: "Dungreed 모작",
       period: "2022.03 ~ 2022.04",
-      type: "모작",
+      type: "2D Roguelike Action (모작)",
       role: "1인 개발",
       tech: ["C/C++", "WinAPI"],
       cardBanner: "assets/images/dungreed/banner.png",
@@ -498,12 +508,11 @@ const portfolioData = {
       githubLink: "https://github.com/Elpoco/CPP_Dungreed",
       youtubeUrl: "https://www.youtube.com/embed/2GJa40E7roc",
       platforms: ["PC"],
-      description: "C++ WinAPI 기반 2D 로그라이크 게임 엔진 및 Dungreed 모작 프로젝트. 카메라, 렌더링 파이프라인, 맵 에디터 자체 구현.",
+      description: "C++ WinAPI로 렌더링 루프, 카메라, 맵 에디터를 직접 구현한 2D 로그라이크 액션 게임 Dungreed 모작 프로젝트.",
       details: [
-        "GDI 더블 버퍼링(Double Buffering) 렌더링 파이프라인 구축을 통한 화면 깜빡임 제거",
         "카메라 뷰포트 영역(AABB) 기반 컬링 로직을 적용하여 화면 밖 오브젝트 Draw 연산 배제",
         "타일 배치, 오브젝트 스폰 위치, 벽 콜라이더를 설정할 수 있는 WinAPI 자체 맵 툴 개발",
-        "AABB 충돌 판정 및 인벤토리, 장비/음식 상점, 캐릭터 능력치 성장 시스템 구현",
+        "인벤토리, 장비/음식 상점, 캐릭터 능력치 성장 시스템 구현",
       ],
       technical: [
         {
@@ -516,15 +525,15 @@ const portfolioData = {
         },
       ],
       achievements: [
-        { title: "Custom 2D Engine", desc: "외부 라이브러리 없이 WinAPI 기반 2D 렌더링 루프 직접 구축" }
+        { title: "Custom 2D Framework", desc: "외부 라이브러리 없이 WinAPI 기반 2D 렌더링 루프 직접 구축" }
       ]
     },
     {
       id: "proj_hollowknight",
-      companyId: "exp_kyungil",
+      companyId: "",
       name: "Hollow Knight 모작",
       period: "2022.01",
-      type: "모작",
+      type: "2D Metroidvania Action (모작)",
       role: "1인 개발",
       tech: ["C/C++", "WinAPI"],
       cardBanner: "assets/images/hollowknight/banner.png",
@@ -536,8 +545,8 @@ const portfolioData = {
       platforms: ["PC"],
       description: "C++ WinAPI 기반 2D 메트로배니아 액션 게임 모작 프로젝트. 정밀 점프 물리 및 보스 FSM 구현.",
       details: [
-        "키 입력 처리 및 2D 물리 반응 구현",
-        "보스 몬스터 상태 머신 설계",
+        "2D 충돌 처리 구현",
+        "보스 몬스터 FSM 기반 패턴 전환 설계",
         "패링 타이밍 판정 및 성공 시 반격 이펙트/무적 판정 구현"
       ],
       technical: [
@@ -551,56 +560,20 @@ const portfolioData = {
       ]
     },
     {
-      id: "proj_borabit",
+      id: "proj_banco_exchanges",
       companyId: "exp_banco",
-      name: "보라비트",
-      period: "2021.06 ~ 2021.08",
+      name: "가상화폐 거래소 3종 (보라비트 · 메타벡스 · NFEX)",
+      period: "2021.06 ~ 2021.10",
       type: "Web Service",
       role: "백엔드 유지보수",
       tech: ["PHP", "MySQL"],
       cardBanner: "assets/images/borabit/banner.png",
       banner: "assets/images/borabit/library.png",
       hero: "assets/images/borabit/hero.png",
-      playLink: "https://www.borabit.com/",
       platforms: ["Web"],
-      description: "가상화폐 거래소 '보라비트' 백엔드 유지보수 및 보안 기능 개발.",
+      description: "가상화폐 거래소 3종(보라비트, 메타벡스, NFEX)의 PHP 백엔드 유지보수 및 보안 취약점 조치.",
       details: [
-        "외부 보안 취약점 점검(모의해킹) 결과에 따른 보안 조치 및 패치",
-        "거래소 보안 심사 통과를 위한 웹/서버 취약점 보완"
-      ]
-    },
-    {
-      id: "proj_metavex",
-      companyId: "exp_banco",
-      name: "메타벡스",
-      period: "2021.06 ~ 2021.08",
-      type: "Web Service",
-      role: "백엔드 유지보수",
-      tech: ["PHP", "MySQL"],
-      cardBanner: "assets/images/metavex/banner.png",
-      banner: "assets/images/metavex/library.png",
-      hero: "assets/images/metavex/hero.png",
-      platforms: ["Web"],
-      description: "가상화폐 거래소 '메타벡스' 백엔드 유지보수 및 보안 기능 개발.",
-      details: [
-        "외부 보안 취약점 점검(모의해킹) 결과에 따른 보안 조치 및 패치",
-        "거래소 보안 심사 통과를 위한 웹/서버 취약점 보완"
-      ]
-    },
-    {
-      id: "proj_nfex",
-      companyId: "exp_banco",
-      name: "NFEX",
-      period: "2021.06 ~ 2021.08",
-      type: "Web Service",
-      role: "백엔드 유지보수",
-      tech: ["PHP", "MySQL"],
-      cardBanner: "assets/images/empty/banner.png",
-      banner: "assets/images/empty/library.png",
-      hero: "assets/images/empty/hero.png",
-      platforms: ["Web"],
-      description: "가상화폐 거래소 'NFEX' 백엔드 유지보수 및 보안 기능 개발.",
-      details: [
+        "거래소 3종 PHP 백엔드 유지보수 및 기능 개발",
         "외부 보안 취약점 점검(모의해킹) 결과에 따른 보안 조치 및 패치",
         "거래소 보안 심사 통과를 위한 웹/서버 취약점 보완"
       ]
@@ -730,7 +703,7 @@ const portfolioData = {
       cardBanner: "assets/images/empty/banner.png",
       banner: "assets/images/empty/library.png",
       hero: "assets/images/empty/hero.png",
-      playLink: "--https://play.google.com/store/apps/details?id=com.system.vingo",
+      playLink: "",
       platforms: ["iOS"],
       description: "대학교 출석 연동 및 자가 진단 웹앱 서비스.",
       details: [
@@ -743,7 +716,7 @@ const portfolioData = {
       companyId: "exp_toksolution",
       name: "Only1Trip 관리자 페이지",
       period: "2020.05",
-      type: "Web/App Service",
+      type: "Web Service",
       role: "1인 개발 총괄",
       tech: ["PHP", "MySQL", "JavaScript"],
       cardBanner: "assets/images/only1trip/banner.png",
@@ -762,7 +735,7 @@ const portfolioData = {
       companyId: "exp_toksolution",
       name: "Only1Trip",
       period: "2020.02 ~ 2020.04",
-      type: "Web/App Service",
+      type: "Web Service",
       role: "개발 총괄",
       tech: ["PHP", "MySQL", "JavaScript"],
       cardBanner: "assets/images/only1trip/banner.png",
@@ -834,7 +807,7 @@ const portfolioData = {
       playLink: "https://m.onestore.co.kr/mobilepoc/apps/appsDetail.omp?prodId=0000743106&scYn=Y",
       appleLink: "--https://apps.apple.com/kr/app/%EB%AC%B8%ED%86%A1/id1488438926",
       platforms: ["Android", "iOS"],
-      description: "웹 신호 기반 대량 SMS 위탁 발송 및 실시간 채팅 모바일 앱.",
+      description: "웹 요청을 받아 단말기에서 대량 SMS를 대신 발송하는 위탁 발송 기능과 실시간 채팅 기능을 갖춘 모바일 앱.",
       details: [
         "모바일 단말기 주소록 동기화 기능 구현",
         "BroadcastReceiver 기반 단말기 문자 수신 시그널 감지 및 DB 적재",
@@ -850,25 +823,25 @@ const portfolioData = {
         "assets/images/moontalk/screenshot_06.png",
       ]
     },
-    {
-      id: "proj_loa",
-      companyId: "exp_mirae",
-      name: "로아 망원경",
-      period: "2019.02 ~ 2019.03",
-      type: "App Service",
-      role: "1인 개발",
-      tech: ["Java"],
-      cardBanner: "assets/images/loa/banner.png",
-      banner: "assets/images/loa/library.png",
-      hero: "assets/images/loa/hero.png",
-      playLink: "--https://play.google.com/store/apps/details?id=com.elpoco.p_mapfinder",
-      platforms: ["Android"],
-      description: "게임 '로스트아크' 인게임 보물지도 위치 공유 커뮤니티 앱.",
-      details: [
-        "MySQL 서버 연동 기반 모바일 익명 게시판 및 댓글 기능 구현",
-        "Google AdMob SDK 배너 및 전면 광고 연동"
-      ]
-    }
+    // {
+    //   id: "proj_loa",
+    //   companyId: "exp_mirae",
+    //   name: "로아 망원경",
+    //   period: "2019.02 ~ 2019.03",
+    //   type: "App Service",
+    //   role: "1인 개발",
+    //   tech: ["Java"],
+    //   cardBanner: "assets/images/loa/banner.png",
+    //   banner: "assets/images/loa/library.png",
+    //   hero: "assets/images/loa/hero.png",
+    //   playLink: "--https://play.google.com/store/apps/details?id=com.elpoco.p_mapfinder",
+    //   platforms: ["Android"],
+    //   description: "게임 '로스트아크' 인게임 보물지도 위치 공유 커뮤니티 앱.",
+    //   details: [
+    //     "MySQL 서버 연동 기반 모바일 익명 게시판 및 댓글 기능 구현",
+    //     "Google AdMob SDK 배너 및 전면 광고 연동"
+    //   ]
+    // }
   ]
 };
 
