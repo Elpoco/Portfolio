@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>정지현 포트폴리오</title>
+
+    <!-- Google Fonts for Premium Gaming/Tech Aesthetics -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700&family=Outfit:wght@300;400;600;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons">
+
+    <!-- Styles -->
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+    <link href="css/style.css?v=2" rel="stylesheet">
+
+    <!-- Scripts -->
+    <script src="js/jquery.min.js"></script>
+    <script src="js/bootstrap.min.js" type="text/javascript"></script>
+    <script src="js/projects_data.js?v=2"></script>
+    <script src="js/script.js?v=3"></script>
+    <link rel="shortcut icon" href="favicon.ico">
+</head>
+
+<body>
+    <div id="steam-app">
+        <!-- ############ Steam Header / Top Bar ############ -->
+        <header id="steam-header">
+
+
+            <!-- Navigation Area -->
+            <div class="steam-nav-bar">
+                <!-- Navigation Arrows -->
+                <!-- <div class="steam-arrows">
+                    <button class="nav-arrow-btn" id="btn-back" onclick="historyBack()" disabled>
+                        <i class="material-icons">arrow_back</i>
+                    </button>
+                    <button class="nav-arrow-btn" id="btn-forward" onclick="historyForward()" disabled>
+                        <i class="material-icons">arrow_forward</i>
+                    </button>
+                </div> -->
+
+                <!-- Main Tabs -->
+                <nav class="steam-nav-tabs">
+                    <span class="nav-tab active" data-target="store">HOME</span>
+                    <span class="nav-tab" data-target="library">LIBRARY</span>
+                    <span class="nav-tab" data-target="about">MY</span>
+                </nav>
+
+                <!-- PDF / All-in-One Page Link -->
+                <a href="print.html" class="btn-pdf-view" title="한눈에 스크롤 전체보기 및 PDF 인쇄">
+                    <i class="material-icons">print</i>
+                    <span>PDF / 전체보기</span>
+                </a>
+
+                <!-- Profile Badge -->
+                <div class="steam-profile-badge" onclick="switchTab('about')">
+                    <div class="avatar-container">
+                        <img src="assets/images/jjh2.jpg" alt="Profile Avatar" class="profile-avatar">
+                        <span class="online-indicator"></span>
+                    </div>
+                    <div class="profile-info">
+                        <span class="profile-name">정지현</span>
+                        <div class="profile-status">
+                            <!-- <span class="status-badge">Lv.96</span> -->
+                            <span class="status-text" id="user-status-text">Online</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <!-- ############ Steam App Body ############ -->
+        <main id="steam-body">
+            <!-- LEFT SIDEBAR (Visible primarily in LIBRARY tab, but handles navigation) -->
+            <aside id="steam-sidebar">
+                <!-- <div class="sidebar-header">
+                    <span class="sidebar-title">MY CAREER</span>
+                    <div class="search-box-container">
+                        <input type="text" id="search-input" placeholder="Search projects by name or stack..."
+                            oninput="handleSearch()">
+                        <i class="material-icons search-icon">search</i>
+                    </div>
+                </div> -->
+
+                <div class="sidebar-scrollable">
+                    <!-- Library Home Link -->
+                    <div class="sidebar-item home-item active" onclick="showLibraryHome()">
+                        <i class="material-icons sidebar-item-icon">home</i>
+                        <span class="sidebar-item-name">ALL PROJECTS</span>
+                        <span class="sidebar-count" id="all-projects-count">19</span>
+                    </div>
+
+                    <!-- Chronological Work Experience List -->
+                    <div class="sidebar-group">
+                        <div class="sidebar-group-title">EXPERIENCE</div>
+                        <div class="sidebar-group-list" id="experience-list">
+                            <!-- Dynamic Content Inserted by JS -->
+                        </div>
+                    </div>
+
+                    <!-- Education Group -->
+                    <div class="sidebar-group">
+                        <div class="sidebar-group-title">EDUCATION</div>
+                        <div class="sidebar-group-list" id="education-list">
+                            <!-- Dynamic Content Inserted by JS -->
+                        </div>
+                    </div>
+
+                    <!-- Technical Tech Stack Filters -->
+                    <div class="sidebar-group">
+                        <div class="sidebar-group-title">SKILLS</div>
+                        <div class="sidebar-group-list tech-filter-list" id="tech-filters">
+                            <!-- Dynamic Content Inserted by JS -->
+                        </div>
+                    </div>
+                </div>
+            </aside>
+
+            <!-- RIGHT CONTENT AREA -->
+            <section id="steam-content">
+
+                <!-- 1. STORE PAGE (Introduction & Highlight Summary) -->
+                <div class="content-panel active" id="store-page">
+                    <div class="store-hero">
+                        <div class="store-hero-overlay"></div>
+                        <div class="store-hero-content">
+                            <!-- <span class="store-badge">NEW RELEASE</span> -->
+                            <h1>정지현</h1>
+                            <!-- <p class="about-title-role">Client Game Developer & Software Engineer</p> -->
+                            <p class="about-title-role">Android·iOS 앱과 웹 백엔드를 거쳐 Unity 게임 클라이언트까지, 다양한 플랫폼에서 서비스를 출시해 온 7년 차 개발자입니다.
+                            </p>
+                            <!-- <div class="store-hero-actions">
+                                <button class="btn-steam-primary" onclick="switchTab('library')">
+                                    <i class="material-icons">play_arrow</i> 라이브러리 가기 (프로젝트 감상)
+                                </button>
+                                <button class="btn-steam-secondary" onclick="copyEmail()">
+                                    <i class="material-icons">email</i> 이메일 복사하기
+                                </button>
+                            </div> -->
+                        </div>
+                    </div>
+
+                    <!-- Featured Section -->
+                    <div class="store-section">
+                        <h2 class="store-section-title">PROJECTS</h2>
+                        <div class="featured-grid" id="store-featured-projects">
+                            <!-- JS inserts featured items here -->
+                        </div>
+                    </div>
+
+                    <!-- Store Main Columns -->
+                    <div class="store-section">
+                        <div class="row">
+                            <!-- Left Column: About Me Intro -->
+                            <!-- <div class="col-lg-8">
+                                <div class="store-panel-card">
+                                    <h3>ABOUT ME</h3>
+                                    <p class="intro-long-text">
+                                        안녕하세요! 코딩이 즐거운 개발자 <strong>정지현</strong>입니다.<br>
+                                        2019년부터 다양한 모바일 앱과 웹 개발, 하이브리드 앱과 백엔드 서버 개발을 시작으로, 현재는 유니티(Unity) 엔진을 활용한 3D 방치형
+                                        RPG,
+                                        하이퍼 캐주얼 게임 및 스팀 출시작까지 아우르는 <strong>클라이언트 & 서버 개발자</strong>로 활약하고 있습니다.
+                                    </p>
+                                    <p class="intro-long-text">
+                                        문제를 끝까지 해결하려는 끈기와 새로운 기술을 빠르게 습득하는 학습 능력을 강점으로 가지고 있습니다. 게임의 재미와 사용자 경험을 중요하게
+                                        생각하며, 안정적이고 확장 가능한 시스템을 구현하기 위해 항상 더 나은 구조와 방법을 고민합니다.
+                                    </p>
+                                </div>
+                            </div> -->
+                            <!-- Right Column: Quick Contacts Info -->
+                            <!-- <div class="col-lg-4">
+                                <div class="store-panel-card side-info">
+                                    <h3>GAME SPECS (기본 정보)</h3>
+                                    <ul class="spec-list">
+                                        <li><strong>이름:</strong> 정지현</li>
+                                        <li><strong>생년월일:</strong> 96.11.25 (<span class="dynamic-age"></span>세)</li>
+                                        <li><strong>연락처:</strong> 010-8990-4721</li>
+                                        <li><strong>이메일:</strong> <span class="click-email-text"
+                                                onclick="copyEmail()">wjdwlgus96@gmail.com</span></li>
+                                        <li><strong>거주지:</strong> 서울 성동구 성수동</li>
+                                        <li><strong>주요 분야:</strong> Game Client, Server, Mobile App</li>
+                                    </ul>
+                                </div>
+                            </div> -->
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 2. LIBRARY HOME (Projects Grid Layout) -->
+                <div class="content-panel" id="library-home">
+                    <!-- Library Controls Header -->
+                    <div class="library-header">
+                        <div class="library-title-bar">
+                            <h2>All Projects (<span id="filtered-projects-count">19</span>)</h2>
+                            <div class="library-display-options">
+                                <button class="display-btn active" id="display-grid"
+                                    onclick="setLibraryDisplay('grid')">
+                                    <i class="material-icons">grid_on</i> Grid
+                                </button>
+                                <button class="display-btn" id="display-list" onclick="setLibraryDisplay('list')">
+                                    <i class="material-icons">view_list</i> List
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Active filters tracker -->
+                        <div class="active-filters-tracker" id="active-filters-container" style="display: none;">
+                            <span class="filter-label">Active Filters:</span>
+                            <span id="active-filters-badges"></span>
+                            <span class="clear-filters-btn" onclick="clearAllFilters()">Clear All</span>
+                        </div>
+                    </div>
+
+                    <!-- Projects Grid Container -->
+                    <div class="projects-grid-view" id="projects-container">
+                        <!-- Dynamic Grid Cards Inserted by JS -->
+                    </div>
+                </div>
+
+                <!-- 3. PROJECT DETAIL PAGE (Detailed View for Single Project) -->
+                <div class="content-panel" id="project-details">
+                    <!-- Detail Hero Banner -->
+                    <div class="detail-hero" id="detail-banner">
+                        <div class="detail-hero-overlay"></div>
+                        <div class="detail-hero-content">
+                            <!-- <span class="detail-project-type" id="detail-type">Commercial Game</span> -->
+                            <h1 id="detail-title">Rope Up!</h1>
+                            <div class="detail-actions">
+                                <a href="#" target="_blank" class="btn-play" id="detail-play-btn">
+                                    <i class="material-icons">play_arrow</i> PLAY NOW
+                                </a>
+                                <a href="#" target="_blank" class="btn-github" id="detail-github-btn">
+                                    <img src="assets/icons/github.svg" class="github-icon-white" alt="GitHub"> SOURCE
+                                    CODE
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Details Content Grid -->
+                    <div class="detail-layout">
+                        <!-- Left Block: Game Overview, Video, and Responsibilities -->
+                        <div class="detail-main">
+                            <!-- Description Block -->
+                            <div class="detail-card">
+                                <h3>ABOUT THIS PROJECT</h3>
+                                <p class="project-desc-text" id="detail-description">프로젝트 상세 설명글이 위치합니다.</p>
+                            </div>
+
+                            <!-- Youtube Trailer Embed Container -->
+                            <div class="detail-media" id="detail-media-container">
+                                <!-- Dynamic iframe or video element -->
+                            </div>
+
+                            <!-- Screenshot Carousel (Google Play Style) -->
+                            <div class="screenshot-carousel-wrapper" id="screenshot-carousel" style="display: none;">
+                                <h3 class="screenshot-carousel-title">SCREENSHOTS</h3>
+                                <div class="screenshot-carousel-viewport">
+                                    <button class="carousel-nav-btn carousel-prev" id="carousel-prev-btn"
+                                        onclick="carouselScroll(-1)">
+                                        <i class="material-icons">chevron_left</i>
+                                    </button>
+                                    <div class="screenshot-carousel-track" id="screenshot-track">
+                                        <!-- Dynamic screenshot images inserted by JS -->
+                                    </div>
+                                    <button class="carousel-nav-btn carousel-next" id="carousel-next-btn"
+                                        onclick="carouselScroll(1)">
+                                        <i class="material-icons">chevron_right</i>
+                                    </button>
+                                    <!-- <div class="carousel-indicators" id="carousel-indicators"> -->
+                                    <!-- Dynamic dot indicators -->
+                                    <!-- </div> -->
+                                </div>
+                            </div>
+
+                            <!-- Responsibilities Block -->
+                            <div class="detail-card">
+                                <h3>KEY DEVELOPMENTS</h3>
+                                <ul class="responsibilities-list" id="detail-responsibilities">
+                                    <!-- Dynamic points loaded by JS -->
+                                </ul>
+                            </div>
+
+                            <!-- System Requirements (System specs) -->
+                            <!-- <div class="detail-card system-reqs" id="technical-section">
+                                <h3>Technical</h3>
+                                <ul class="responsibilities-list" id="detail-technical">
+                                    
+                                </ul>
+                            </div> -->
+                        </div>
+
+                        <!-- Right Block: Sidebar Game Specs & Achievements -->
+                        <div class="detail-side">
+                            <!-- Game Info Spec -->
+                            <div class="detail-card spec-card">
+                                <h3>PROJECT DETAILS</h3>
+                                <table class="detail-spec-table">
+                                    <tr>
+                                        <td>Release Period</td>
+                                        <td id="detail-spec-period">2025.03 ~ 2026.05</td>
+                                    </tr>
+                                    <!-- <tr>
+                                        <td>Developer</td>
+                                        <td>Elpoco (정지현)</td>
+                                    </tr> -->
+                                    <tr>
+                                        <td>Platforms</td>
+                                        <td id="detail-spec-platforms">
+                                            <!-- Icons -->
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td>Tech Stack</td>
+                                        <td id="detail-spec-tech">
+                                            <!-- Tags -->
+                                        </td>
+                                    </tr>
+                                </table>
+                            </div>
+
+                            <!-- Achievements Block (도전 과제) -->
+                            <div class="detail-card achievements-card" id="achievements-section">
+                                <h3>ACHIEVEMENTS</h3>
+                                <div class="achievements-grid" id="detail-achievements">
+                                    <!-- Dynamic achievements badges loaded by JS -->
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Back to library button -->
+                    <div class="detail-footer-nav text-center py-4">
+                        <button class="btn-steam-secondary" onclick="showLibraryHome()">
+                            <i class="material-icons">arrow_back</i> Back to Projects Library
+                        </button>
+                    </div>
+                </div>
+
+                <!-- 4. COMPANY DETAIL PAGE (Experience/Education Details) -->
+                <div class="content-panel" id="company-details">
+                    <div class="company-header-banner">
+                        <div class="company-banner-overlay"></div>
+                        <div class="company-header-info">
+                            <!-- <span class="company-tag" id="company-type-label">COMPANY</span> -->
+                            <h1 id="company-name">파이어슈라이크게임즈</h1>
+                            <span class="company-period" id="company-period">2022.06 ~ 2026.01</span>
+                        </div>
+                    </div>
+
+                    <div class="company-body">
+                        <div class="row">
+                            <div class="col-lg-8">
+                                <div class="store-panel-card">
+                                    <h3>ROLE & RESPONSIBILITIES</h3>
+                                    <h4 class="company-role-title" id="company-role">유니티 클라이언트 및 서버 개발</h4>
+                                    <p class="company-desc" id="company-description">회사에 대한 상세 설명 및 전반적인 업무 요약이 위치합니다.
+                                    </p>
+                                </div>
+                            </div>
+                            <div class="col-lg-4">
+                                <div class="store-panel-card side-info" id="company-quick-specs">
+                                    <h3>OVERVIEW SPECS</h3>
+                                    <ul class="spec-list">
+                                        <li><strong>소속:</strong> <span id="spec-company-title">파이어슈라이크게임즈</span>
+                                        </li>
+                                        <li><strong>기간:</strong> <span id="spec-company-period">43개월 (약 3년
+                                                7개월)</span></li>
+                                        <li><strong>역할:</strong> <span id="spec-company-role">풀스택 클라이언트 프로그래머</span>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Projects Under This Company -->
+                        <div class="store-section mt-5">
+                            <h3 class="store-section-title">PROJECTS</h3>
+                            <div class="projects-grid-view" id="company-projects-container">
+                                <!-- Cards inserted by JS -->
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 5. COMMUNITY PAGE (Skills & General Achievements) -->
+                <div class="content-panel" id="community-page">
+                    <div class="community-banner">
+                        <div class="community-banner-overlay"></div>
+                        <div class="community-banner-content">
+                            <h1>COMMUNITY ACTIVITY Showcase</h1>
+                            <p>개발자 정지현의 핵심 보유 기술 및 전체 프로젝트 도전 과제(업적)를 통합하여 표시합니다.</p>
+                        </div>
+                    </div>
+
+                    <!-- Skills Matrix -->
+                    <div class="store-section">
+                        <h2 class="store-section-title">TECHNICAL INVENTORY (보유 기술 스택)</h2>
+                        <div class="skills-grid" id="community-skills-list">
+                            <!-- Skill Cards loaded by JS -->
+                        </div>
+                    </div>
+
+                    <!-- Cumulative Achievements -->
+                    <div class="store-section">
+                        <h2 class="store-section-title">CUMULATIVE ACHIEVEMENTS (통합 도전 과제)</h2>
+                        <div class="all-achievements-grid" id="community-achievements-list">
+                            <!-- All project achievements listed in grid -->
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 6. ABOUT ME FULL RESUME PAGE -->
+                <div class="content-panel" id="about-page">
+                    <div class="about-header">
+                        <img src="assets/images/jjh2.jpg" alt="정지현 사진" class="about-photo">
+                        <div class="about-header-text">
+                            <h1>정지현</h1>
+                            <!-- <p class="about-title-role">Client Game Developer & Software Engineer</p> -->
+                            <p class="about-quote">"게임의 재미와 사용자 경험을 중요하게 생각하며, 안정적이고 확장 가능한 시스템을 구현하기 위해 항상 더 나은 구조와 방법을
+                                고민합니다."</p>
+                        </div>
+                    </div>
+
+                    <div class="row mt-4">
+
+                        <div class="col-md-8">
+                            <div class="store-panel-card">
+                                <h3>ABOUT ME</h3>
+                                <p class="intro-long-text">
+                                    안녕하세요! 코딩이 즐거운 개발자 <strong>정지현</strong>입니다.<br>
+                                    2019년부터 다양한 모바일 앱과 웹 개발, 하이브리드 앱과 백엔드 서버 개발을 시작으로, 현재는 유니티(Unity) 엔진을 활용한 3D 방치형
+                                    RPG,
+                                    하이퍼 캐주얼 게임 및 스팀 출시작까지 아우르는 <strong>클라이언트 개발자</strong>로 활약하고 있습니다.
+                                </p>
+                                <p class="intro-long-text">
+                                    문제를 끝까지 해결하려는 끈기와 새로운 기술을 빠르게 습득하는 학습 능력을 강점으로 가지고 있습니다. 게임의 재미와 사용자 경험을 중요하게
+                                    생각하며, 안정적이고 확장 가능한 시스템을 구현하기 위해 항상 더 나은 구조와 방법을 고민합니다.
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="col-md-4">
+                            <div class="store-panel-card">
+                                <h3>CONTACT PROFILE</h3>
+                                <ul class="spec-list">
+                                    <li><i class="material-icons info-icon-small">place</i> <strong>Location:</strong>
+                                        서울 성동구 성수동</li>
+                                    <li><i class="material-icons info-icon-small">cake</i> <strong>Age:</strong>
+                                        96.11.25 (<span class="dynamic-age"></span>세)</li>
+                                    <li><i class="material-icons info-icon-small">phone</i> <strong>Phone:</strong>
+                                        010-8990-4721</li>
+                                    <li><i class="material-icons info-icon-small">email</i> <strong>Email:</strong>
+                                        <span class="click-email-text" onclick="copyEmail()">wjdwlgus96@gmail.com</span>
+                                    </li>
+                                    <!-- <li><i class="material-icons info-icon-small">code</i> <strong>GitHub:</strong> <a
+                                            href="https://github.com/Elpoco" target="_blank">github.com/Elpoco</a></li> -->
+                                    <!-- <li><i class="material-icons info-icon-small">language</i> <strong>Portfolio:</strong>
+                                        <a href="https://elpoco.github.io/Portfolio/"
+                                            target="_blank">elpoco.github.io/Portfolio/</a>
+                                    </li> -->
+                                    <!-- <li><i class="material-icons info-icon-small">rss_feed</i> <strong>Blog:</strong> <a
+                                            href="https://elpoco.tistory.com" target="_blank">elpoco.tistory.com</a>
+                                    </li> -->
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="store-section text-center py-4">
+                        <a href="print.html" class="btn-steam-primary px-4 py-3"
+                            style="font-size: 14px; text-decoration: none; display: inline-flex; align-items: center; gap: 8px;">
+                            <i class="material-icons">description</i> 전체 프로젝트 한눈에 보기 & PDF 인쇄
+                        </a>
+                    </div>
+                </div>
+
+            </section>
+        </main>
+    </div>
+</body>
+
+</html>
