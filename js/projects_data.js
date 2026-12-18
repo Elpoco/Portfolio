@@ -14,7 +14,7 @@ const portfolioData = {
     portfolioUrl: "https://elpoco.github.io/Portfolio/print.html",
     address: "서울 성동구 성수동",
     birth: "1996.11.25",
-    summary: "Android·iOS 앱과 웹 백엔드를 거쳐 Unity 게임 클라이언트까지, 다양한 플랫폼에서 서비스를 출시해 온 7년 차 개발자입니다. 최근에는 Steam 게임 2종을 직접 출시하고 운영하고 있습니다."
+    summary: "Android·iOS 앱과 웹 백엔드를 거쳐 Unity 게임 클라이언트까지, 다양한 플랫폼에서 서비스를 출시해 온 개발자입니다."
 
     //다양한 프로젝트를 경험하며 실무 역량과 문제 해결 능력을 쌓아온 게임 개발자입니다.
 
